@@ -1,0 +1,57 @@
+
+/* ===== Delayed Text Appearance (2s) ===== */
+.fade-in-delay {
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* ===== How It Works Cards ===== */
+.how-card {
+  width: 280px;
+  height: 220px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  padding: 24px;
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-8px);
+  background: #f0f7ff;
+  color: #0f172a;
+}
+
+/* ===== Career Option Cards ===== */
+.career-card {
+  width: 300px;
+  min-height: 260px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  padding: 22px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-8px);
+  background: #eefcf6;
+}
+
+.career-card .icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* ===== CTA Section ===== */
+.cta-section {
+  background: linear-gradient(135deg, #dbeafe, #ecfeff);
+  padding: 70px 20px;
+  border-radius: 20px;
+  text-align: center;
+}
