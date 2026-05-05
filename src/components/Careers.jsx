@@ -11,6 +11,7 @@ const careers = [
     <section className="fade-up">
       <div className="container">
         <h2>Career Options</h2>
+        <h2>Learning git and github</h2>
         <div className="career-grid">
   {careers.map((c, i) => (
     <div key={i} className="career-card">
